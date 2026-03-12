@@ -1,0 +1,6 @@
+@VERION_HostAddress = http://localhost:5276
+
+GET {{VERION_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
